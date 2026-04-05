@@ -12,7 +12,7 @@ const CartDrawer = () => {
     const orderLines = items.map(
       (item) => `• ${item.product.name} x${item.quantity} — ${formatRupiah(item.product.price * item.quantity)}`
     );
-    const message = `🛒 *Pesanan Baru dari NEONYX*\n\n${orderLines.join('\n')}\n\n💰 *Total: ${formatRupiah(totalPrice)}*\n\nMohon konfirmasi pesanan saya!`;
+    const message = `Pesanan Baru dari NEONYX\n\n${orderLines.join('\n')}\n\n Total: ${formatRupiah(totalPrice)}\n\nMohon konfirmasi pesanan saya!`;
     const encoded = encodeURIComponent(message);
     window.open(`https://wa.me/6285767973635?text=${encoded}`, '_blank');
   };

@@ -55,7 +55,7 @@ const Navbar = () => {
               PRODUK
             </Link>
             <Link to="/about" className="text-xs font-bold text-muted-foreground hover:text-primary transition-colors tracking-widest uppercase">
-              TENTANG
+              TENTANG KAMI
             </Link>
           </div>
         </div>
@@ -135,7 +135,7 @@ const Navbar = () => {
           <div className="flex flex-col gap-4 p-4">
             <Link to="/" className="text-sm font-semibold text-muted-foreground hover:text-primary transition-colors" onClick={() => setMenuOpen(false)}>BERANDA</Link>
             <Link to="/products" className="text-sm font-semibold text-muted-foreground hover:text-primary transition-colors" onClick={() => setMenuOpen(false)}>PRODUK</Link>
-            <Link to="/about" className="text-sm font-semibold text-muted-foreground hover:text-primary transition-colors" onClick={() => setMenuOpen(false)}>TENTANG</Link>
+            <Link to="/about" className="text-sm font-semibold text-muted-foreground hover:text-primary transition-colors" onClick={() => setMenuOpen(false)}>TENTANG KAMI</Link>
           </div>
         </motion.div>
       )}
